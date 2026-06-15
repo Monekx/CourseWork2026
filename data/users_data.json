@@ -1,0 +1,34 @@
+[
+  {
+    "id": "auth-teach-1",
+    "username": "cooper",
+    "password": "123",
+    "name": "Ms. Cooper",
+    "role": "teacher",
+    "avatar": "👩‍🏫"
+  },
+  {
+    "id": "auth-teach-2",
+    "username": "harrison",
+    "password": "123",
+    "name": "Mr. Harrison",
+    "role": "teacher",
+    "avatar": "👨‍🏫"
+  },
+  {
+    "id": "auth-stud-1",
+    "username": "sophia",
+    "password": "123",
+    "name": "Sophia",
+    "role": "student",
+    "avatar": "👩‍🎓"
+  },
+  {
+    "id": "auth-stud-2",
+    "username": "liam",
+    "password": "123",
+    "name": "Liam",
+    "role": "student",
+    "avatar": "👨‍🎓"
+  }
+]

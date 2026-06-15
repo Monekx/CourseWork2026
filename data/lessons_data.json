@@ -1,0 +1,301 @@
+[
+  {
+    "id": "lesson-1",
+    "title": "Solar Physics & Corona Dynamics",
+    "subject": "Science",
+    "gradeLevel": "Sophia",
+    "duration": 60,
+    "date": "2026-06-13",
+    "startTime": "10:00",
+    "endTime": "11:00",
+    "objectives": "1. Describe the structure of the solar atmosphere.\n2. Understand magnetic field reconnection events driving solar coronal mass ejections (CMEs).\n3. Match electromagnetic emission ranges to solar observatory filters.",
+    "outline": "### Lesson Progression\n\n#### 1. Warm-up: Solar Weather (10 mins)\n- Brief showcase of the Solar Dynamics Observatory's live 171Å feed.\n- Classroom discussion: What happens when modern satellite systems intercept a Carrington-class CME?\n\n#### 2. Direct Instruction: Coronal Stratification (20 mins)\n- Breakdown of chromosphere, transition region, and outer corona temperature anomalies (1 million Kelvin mystery).\n- Visualizing solar magnetic loops and plasma confinement.\n\n#### 3. Group Activity: Filter Mapping (20 mins)\n- Students pair up to map solar spectrum lines (H-Alpha, Calcium-II K, Fe IX) to their diagnostic temperatures in a Google workbook.\n\n#### 4. Exit Ticket / Quiz (10 mins)\n- Brief evaluation: Define why high energy emissions originate in coronal regions rather than the cold photosphere.",
+    "materials": [
+      "Solar Dynamics Observatory online portal link",
+      "Spectroscopy analysis printouts",
+      "Diffraction grating sliders"
+    ],
+    "checklist": [
+      {
+        "id": "c1-1",
+        "text": "Download diagnostic maps and student worksheet.",
+        "completed": true,
+        "role": "teacher"
+      },
+      {
+        "id": "c1-2",
+        "text": "Setup classroom projector with solar live-stream.",
+        "completed": true,
+        "role": "teacher"
+      },
+      {
+        "id": "c1-3",
+        "text": "Complete pre-class reading on photosphere structure.",
+        "completed": true,
+        "role": "student"
+      },
+      {
+        "id": "c1-4",
+        "text": "Bring colored charting pens for filter mapping.",
+        "completed": false,
+        "role": "student"
+      },
+      {
+        "id": "c1-5",
+        "text": "Submit Group Diagnostic Handout by end of hour.",
+        "completed": false,
+        "role": "both"
+      }
+    ],
+    "comments": [
+      {
+        "id": "m1-1",
+        "authorId": "auth-teach-1",
+        "authorName": "Ms. Cooper",
+        "authorRole": "teacher",
+        "text": "Welcome students! Please review the pre-read material about solar magnetic structures. We'll be doing a live demonstration using solar software tomorrow.",
+        "timestamp": "2026-06-13T10:40:16.705Z"
+      },
+      {
+        "id": "m1-2",
+        "authorId": "auth-stud-1",
+        "authorName": "Sophia (Student)",
+        "authorRole": "student",
+        "text": "I read Chapter 4 on coronal temperatures! Is it true that the heating is caused by nanoflares?",
+        "timestamp": "2026-06-13T12:10:16.705Z"
+      },
+      {
+        "id": "m1-3",
+        "authorId": "auth-teach-1",
+        "authorName": "Ms. Cooper",
+        "authorRole": "teacher",
+        "text": "Spot on, Sophia! Magnetic reconnection and Alfvén wave models are the leading theories. We will compare both in our active lab work.",
+        "timestamp": "2026-06-13T13:40:16.705Z"
+      }
+    ],
+    "status": "scheduled",
+    "teachers": [
+      "Ms. Cooper"
+    ],
+    "students": [
+      "auth-stud-1"
+    ],
+    "reminders": [
+      5,
+      15
+    ]
+  },
+  {
+    "id": "lesson-2",
+    "title": "Superposition and Quantum Circuits",
+    "subject": "Computer Science",
+    "gradeLevel": "Liam",
+    "duration": 90,
+    "date": "2026-06-14",
+    "startTime": "13:00",
+    "endTime": "14:30",
+    "objectives": "1. Implement single-qubit gates (Hadamard, Pauli-X) inside circuit graphs.\n2. Quantify measurement probabilities from mixed quantum states.\n3. Identify computational bottlenecks resolved by quantum computing algorithms.",
+    "outline": "### Quantum Circuits Introduction\n\n#### 1. Classical vs Quantum (15 mins)\n- Conceptualize bit strings vs multi-dimensional state hyperspheres (Bloch Sphere).\n\n#### 2. The Hadamard Portal (30 mins)\n- Math session: Expressing the Hadamard transform on standard |0⟩ and |1⟩ inputs.\n- Active visual plotting of standard probabilities.\n\n#### 3. Direct Lab: Qubit Gates Playground (35 mins)\n- Interactive Jupyter Notebook playground testing circuit outputs in simulators.\n- Creating EPR entangled pairs using Hadamard and CNOT gates.\n\n#### 4. Retro / Debrief (10 mins)\n- Group discussion: Why does measuring state collapse the quantum potential?",
+    "materials": [
+      "Web Quantum Composer account credentials",
+      "Linear Algebra cheat-sheets (matrix multiplication, vectors)",
+      "Computing superposition guidelines"
+    ],
+    "checklist": [
+      {
+        "id": "c2-1",
+        "text": "Verify Docker containers for Jupyter Lab are running.",
+        "completed": false,
+        "role": "teacher"
+      },
+      {
+        "id": "c2-2",
+        "text": "Complete linear algebra refresher worksheet.",
+        "completed": true,
+        "role": "student"
+      },
+      {
+        "id": "c2-3",
+        "text": "Run EPR entanglement simulation.",
+        "completed": false,
+        "role": "both"
+      }
+    ],
+    "comments": [
+      {
+        "id": "m2-1",
+        "authorId": "auth-stud-2",
+        "authorName": "Liam (Student)",
+        "authorRole": "student",
+        "text": "Does the quantum simulator handle more than 3 qubits? I tried running a multi-gate entangler earlier and had some latency.",
+        "timestamp": "2026-06-13T06:40:16.705Z"
+      },
+      {
+        "id": "m2-2",
+        "authorId": "auth-teach-1",
+        "authorName": "Ms. Cooper",
+        "authorRole": "teacher",
+        "text": "Hi Liam, yes, our simulator handles up to 5 qubits. I will check the memory config on our local server to optimize the speed.",
+        "timestamp": "2026-06-13T07:40:16.705Z"
+      }
+    ],
+    "status": "draft",
+    "teachers": [
+      "Ms. Cooper"
+    ],
+    "students": [
+      "auth-stud-2"
+    ],
+    "reminders": [
+      15
+    ]
+  },
+  {
+    "id": "lesson-1781537866210jjv",
+    "title": "GG",
+    "subject": "Science",
+    "gradeLevel": "Liam",
+    "duration": 60,
+    "date": "2026-06-15",
+    "startTime": "09:00",
+    "endTime": "10:00",
+    "objectives": "",
+    "outline": "### Introduction\n- Topic start\n\n### Core Activities\n- Hands on lab\n\n### Wrap-up\n- Reflection and exit summary",
+    "materials": [],
+    "checklist": [],
+    "comments": [
+      {
+        "id": "comment-1781537890180s49",
+        "authorId": "auth-stud-2",
+        "authorName": "Liam",
+        "authorRole": "student",
+        "text": "123",
+        "timestamp": "2026-06-15T15:38:10.180Z"
+      },
+      {
+        "id": "comment-17815379361372p7",
+        "authorId": "auth-teach-1",
+        "authorName": "Ms. Cooper",
+        "authorRole": "teacher",
+        "text": "gg",
+        "timestamp": "2026-06-15T15:38:56.137Z"
+      },
+      {
+        "id": "comment-1781538317431i82",
+        "authorId": "auth-stud-2",
+        "authorName": "Liam",
+        "authorRole": "student",
+        "text": "112233",
+        "timestamp": "2026-06-15T15:45:17.431Z"
+      },
+      {
+        "id": "comment-1781538328534x2i",
+        "authorId": "auth-stud-2",
+        "authorName": "Liam",
+        "authorRole": "student",
+        "text": "112233",
+        "timestamp": "2026-06-15T15:45:28.534Z"
+      }
+    ],
+    "status": "draft",
+    "teachers": [
+      "Staff"
+    ],
+    "students": [
+      "auth-stud-2"
+    ],
+    "reminders": [
+      15
+    ]
+  },
+  {
+    "id": "lesson-17815491686279dk",
+    "title": "112233",
+    "subject": "Science",
+    "gradeLevel": "Sophia",
+    "duration": 60,
+    "date": "2026-06-15",
+    "startTime": "09:00",
+    "endTime": "10:00",
+    "objectives": "",
+    "outline": "### Introduction\n- Topic start\n\n### Core Activities\n- Hands on lab\n\n### Wrap-up\n- Reflection and exit summary",
+    "materials": [],
+    "checklist": [],
+    "comments": [
+      {
+        "id": "comment-1781549180168gx9",
+        "authorId": "auth-stud-1",
+        "authorName": "Sophia",
+        "authorRole": "student",
+        "text": "112233",
+        "timestamp": "2026-06-15T18:46:20.168Z"
+      },
+      {
+        "id": "comment-1781549585134tn4",
+        "authorId": "auth-stud-1",
+        "authorName": "Sophia",
+        "authorRole": "student",
+        "text": "112233",
+        "timestamp": "2026-06-15T18:53:05.134Z"
+      },
+      {
+        "id": "comment-1781549619673cjr",
+        "authorId": "auth-stud-1",
+        "authorName": "Sophia",
+        "authorRole": "student",
+        "text": "112233",
+        "timestamp": "2026-06-15T18:53:39.673Z"
+      },
+      {
+        "id": "comment-1781549634436u6n",
+        "authorId": "auth-teach-1",
+        "authorName": "Ms. Cooper",
+        "authorRole": "teacher",
+        "text": "да броу, чтоу",
+        "timestamp": "2026-06-15T18:53:54.436Z"
+      },
+      {
+        "id": "comment-17815496397926r0",
+        "authorId": "auth-teach-1",
+        "authorName": "Ms. Cooper",
+        "authorRole": "teacher",
+        "text": "ауе",
+        "timestamp": "2026-06-15T18:53:59.792Z"
+      },
+      {
+        "id": "comment-17815496451702wr",
+        "authorId": "auth-stud-1",
+        "authorName": "Sophia",
+        "authorRole": "student",
+        "text": "та не братан",
+        "timestamp": "2026-06-15T18:54:05.170Z"
+      },
+      {
+        "id": "comment-17815497380913ki",
+        "authorId": "auth-stud-1",
+        "authorName": "Sophia",
+        "authorRole": "student",
+        "text": "ой",
+        "timestamp": "2026-06-15T18:55:38.091Z"
+      },
+      {
+        "id": "comment-17815497414565ew",
+        "authorId": "auth-teach-1",
+        "authorName": "Ms. Cooper",
+        "authorRole": "teacher",
+        "text": "да да",
+        "timestamp": "2026-06-15T18:55:41.456Z"
+      }
+    ],
+    "status": "draft",
+    "teachers": [
+      "Staff"
+    ],
+    "students": [
+      "auth-stud-1"
+    ],
+    "reminders": [
+      15
+    ]
+  }
+]

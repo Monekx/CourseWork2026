@@ -1,0 +1,6 @@
+{
+  "name": "Interactive Lesson Planner",
+  "description": "A collaborative, real-time web-based lesson planning system for students and teachers with an interactive calendar, live collaboration, secure user profiles, and automatic notification reminders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
