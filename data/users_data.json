@@ -30,5 +30,13 @@
     "name": "Liam",
     "role": "student",
     "avatar": "👨‍🎓"
+  },
+  {
+    "id": "user-1781788580491441",
+    "username": "monekx",
+    "password": "123123",
+    "name": "Maksym",
+    "role": "teacher",
+    "avatar": "👩‍🏫"
   }
 ]

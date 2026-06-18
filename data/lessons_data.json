@@ -105,7 +105,7 @@
       {
         "id": "c2-1",
         "text": "Verify Docker containers for Jupyter Lab are running.",
-        "completed": false,
+        "completed": true,
         "role": "teacher"
       },
       {
@@ -117,7 +117,7 @@
       {
         "id": "c2-3",
         "text": "Run EPR entanglement simulation.",
-        "completed": false,
+        "completed": true,
         "role": "both"
       }
     ],
@@ -137,6 +137,254 @@
         "authorRole": "teacher",
         "text": "Hi Liam, yes, our simulator handles up to 5 qubits. I will check the memory config on our local server to optimize the speed.",
         "timestamp": "2026-06-13T07:40:16.705Z"
+      },
+      {
+        "id": "comment-1781551461886s9r",
+        "authorId": "auth-teach-1",
+        "authorName": "Ms. Cooper",
+        "authorRole": "teacher",
+        "text": "hahaha",
+        "timestamp": "2026-06-15T19:24:21.886Z"
+      },
+      {
+        "id": "comment-1781551479558muk",
+        "authorId": "auth-stud-2",
+        "authorName": "Liam",
+        "authorRole": "student",
+        "text": "what",
+        "timestamp": "2026-06-15T19:24:39.558Z"
+      },
+      {
+        "id": "comment-1781551488211lfe",
+        "authorId": "auth-teach-1",
+        "authorName": "Ms. Cooper",
+        "authorRole": "teacher",
+        "text": "do the homework bro",
+        "timestamp": "2026-06-15T19:24:48.211Z"
+      },
+      {
+        "id": "comment-17815514918631rj",
+        "authorId": "auth-stud-2",
+        "authorName": "Liam",
+        "authorRole": "student",
+        "text": "nooo",
+        "timestamp": "2026-06-15T19:24:51.863Z"
+      },
+      {
+        "id": "comment-17815514954763df",
+        "authorId": "auth-teach-1",
+        "authorName": "Ms. Cooper",
+        "authorRole": "teacher",
+        "text": "why",
+        "timestamp": "2026-06-15T19:24:55.476Z"
+      },
+      {
+        "id": "comment-1781551511989e25",
+        "authorId": "auth-stud-2",
+        "authorName": "Liam",
+        "authorRole": "student",
+        "text": "😒️",
+        "timestamp": "2026-06-15T19:25:11.989Z"
+      },
+      {
+        "id": "comment-1781551524877poh",
+        "authorId": "auth-teach-1",
+        "authorName": "Ms. Cooper",
+        "authorRole": "teacher",
+        "text": "🙊️",
+        "timestamp": "2026-06-15T19:25:24.877Z"
+      },
+      {
+        "id": "comment-1781551967040dgi",
+        "authorId": "auth-teach-1",
+        "authorName": "Ms. Cooper",
+        "authorRole": "teacher",
+        "text": "why not stupid bastard",
+        "timestamp": "2026-06-15T19:32:47.040Z"
+      },
+      {
+        "id": "comment-1781552352473ewj",
+        "authorId": "auth-stud-2",
+        "authorName": "Liam",
+        "authorRole": "student",
+        "text": "111",
+        "timestamp": "2026-06-15T19:39:12.473Z"
+      },
+      {
+        "id": "comment-1781552450966nun",
+        "authorId": "auth-stud-2",
+        "authorName": "Liam",
+        "authorRole": "student",
+        "text": "123",
+        "timestamp": "2026-06-15T19:40:50.966Z"
+      },
+      {
+        "id": "comment-1781552454048ts3",
+        "authorId": "auth-stud-2",
+        "authorName": "Liam",
+        "authorRole": "student",
+        "text": "111",
+        "timestamp": "2026-06-15T19:40:54.048Z"
+      },
+      {
+        "id": "comment-1781552454749sx8",
+        "authorId": "auth-stud-2",
+        "authorName": "Liam",
+        "authorRole": "student",
+        "text": "1",
+        "timestamp": "2026-06-15T19:40:54.749Z"
+      },
+      {
+        "id": "comment-1781552455016try",
+        "authorId": "auth-stud-2",
+        "authorName": "Liam",
+        "authorRole": "student",
+        "text": "1",
+        "timestamp": "2026-06-15T19:40:55.016Z"
+      },
+      {
+        "id": "comment-17815524553147t6",
+        "authorId": "auth-stud-2",
+        "authorName": "Liam",
+        "authorRole": "student",
+        "text": "1",
+        "timestamp": "2026-06-15T19:40:55.314Z"
+      },
+      {
+        "id": "comment-1781552455584v2d",
+        "authorId": "auth-stud-2",
+        "authorName": "Liam",
+        "authorRole": "student",
+        "text": "1",
+        "timestamp": "2026-06-15T19:40:55.584Z"
+      },
+      {
+        "id": "comment-17815524558583tl",
+        "authorId": "auth-stud-2",
+        "authorName": "Liam",
+        "authorRole": "student",
+        "text": "1",
+        "timestamp": "2026-06-15T19:40:55.858Z"
+      },
+      {
+        "id": "comment-1781552456117bgn",
+        "authorId": "auth-stud-2",
+        "authorName": "Liam",
+        "authorRole": "student",
+        "text": "1",
+        "timestamp": "2026-06-15T19:40:56.117Z"
+      },
+      {
+        "id": "comment-1781552456381gmw",
+        "authorId": "auth-stud-2",
+        "authorName": "Liam",
+        "authorRole": "student",
+        "text": "1",
+        "timestamp": "2026-06-15T19:40:56.381Z"
+      },
+      {
+        "id": "comment-178155245659091l",
+        "authorId": "auth-stud-2",
+        "authorName": "Liam",
+        "authorRole": "student",
+        "text": "1",
+        "timestamp": "2026-06-15T19:40:56.590Z"
+      },
+      {
+        "id": "comment-1781552456812g65",
+        "authorId": "auth-stud-2",
+        "authorName": "Liam",
+        "authorRole": "student",
+        "text": "1",
+        "timestamp": "2026-06-15T19:40:56.812Z"
+      },
+      {
+        "id": "comment-1781552456994heq",
+        "authorId": "auth-stud-2",
+        "authorName": "Liam",
+        "authorRole": "student",
+        "text": "1",
+        "timestamp": "2026-06-15T19:40:56.994Z"
+      },
+      {
+        "id": "comment-1781552457183d0g",
+        "authorId": "auth-stud-2",
+        "authorName": "Liam",
+        "authorRole": "student",
+        "text": "1",
+        "timestamp": "2026-06-15T19:40:57.183Z"
+      },
+      {
+        "id": "comment-1781552457382gcd",
+        "authorId": "auth-stud-2",
+        "authorName": "Liam",
+        "authorRole": "student",
+        "text": "1",
+        "timestamp": "2026-06-15T19:40:57.382Z"
+      },
+      {
+        "id": "comment-1781552457509rgp",
+        "authorId": "auth-stud-2",
+        "authorName": "Liam",
+        "authorRole": "student",
+        "text": "1",
+        "timestamp": "2026-06-15T19:40:57.509Z"
+      },
+      {
+        "id": "comment-1781552457630ozr",
+        "authorId": "auth-stud-2",
+        "authorName": "Liam",
+        "authorRole": "student",
+        "text": "1",
+        "timestamp": "2026-06-15T19:40:57.630Z"
+      },
+      {
+        "id": "comment-17815524577641bm",
+        "authorId": "auth-stud-2",
+        "authorName": "Liam",
+        "authorRole": "student",
+        "text": "1",
+        "timestamp": "2026-06-15T19:40:57.764Z"
+      },
+      {
+        "id": "comment-17815524579068q1",
+        "authorId": "auth-stud-2",
+        "authorName": "Liam",
+        "authorRole": "student",
+        "text": "1",
+        "timestamp": "2026-06-15T19:40:57.906Z"
+      },
+      {
+        "id": "comment-1781552458037cy9",
+        "authorId": "auth-stud-2",
+        "authorName": "Liam",
+        "authorRole": "student",
+        "text": "1",
+        "timestamp": "2026-06-15T19:40:58.037Z"
+      },
+      {
+        "id": "comment-1781552458184q2a",
+        "authorId": "auth-stud-2",
+        "authorName": "Liam",
+        "authorRole": "student",
+        "text": "1",
+        "timestamp": "2026-06-15T19:40:58.184Z"
+      },
+      {
+        "id": "comment-1781552458320sew",
+        "authorId": "auth-stud-2",
+        "authorName": "Liam",
+        "authorRole": "student",
+        "text": "1",
+        "timestamp": "2026-06-15T19:40:58.320Z"
+      },
+      {
+        "id": "comment-17815524614087zi",
+        "authorId": "auth-teach-1",
+        "authorName": "Ms. Cooper",
+        "authorRole": "teacher",
+        "text": "no",
+        "timestamp": "2026-06-15T19:41:01.408Z"
       }
     ],
     "status": "draft",
@@ -220,7 +468,14 @@
     "objectives": "",
     "outline": "### Introduction\n- Topic start\n\n### Core Activities\n- Hands on lab\n\n### Wrap-up\n- Reflection and exit summary",
     "materials": [],
-    "checklist": [],
+    "checklist": [
+      {
+        "id": "item-1781552788970dz",
+        "text": "Фффффф",
+        "completed": false,
+        "role": "student"
+      }
+    ],
     "comments": [
       {
         "id": "comment-1781549180168gx9",
@@ -285,6 +540,86 @@
         "authorRole": "teacher",
         "text": "да да",
         "timestamp": "2026-06-15T18:55:41.456Z"
+      },
+      {
+        "id": "comment-17815509485442b3",
+        "authorId": "auth-stud-1",
+        "authorName": "Sophia",
+        "authorRole": "student",
+        "text": "ку ку епта",
+        "timestamp": "2026-06-15T19:15:48.544Z"
+      },
+      {
+        "id": "comment-1781550957578zf1",
+        "authorId": "auth-teach-1",
+        "authorName": "Ms. Cooper",
+        "authorRole": "teacher",
+        "text": "ну че",
+        "timestamp": "2026-06-15T19:15:57.578Z"
+      },
+      {
+        "id": "comment-1781550967194zhv",
+        "authorId": "auth-stud-1",
+        "authorName": "Sophia",
+        "authorRole": "student",
+        "text": "нада бы быть бытом",
+        "timestamp": "2026-06-15T19:16:07.194Z"
+      },
+      {
+        "id": "comment-17815525085805g4",
+        "authorId": "auth-teach-1",
+        "authorName": "Ms. Cooper",
+        "authorRole": "teacher",
+        "text": "ты че упоротый",
+        "timestamp": "2026-06-15T19:41:48.580Z"
+      },
+      {
+        "id": "comment-1781552514503uen",
+        "authorId": "auth-stud-1",
+        "authorName": "Sophia",
+        "authorRole": "student",
+        "text": "да",
+        "timestamp": "2026-06-15T19:41:54.503Z"
+      },
+      {
+        "id": "comment-1781552519818j1h",
+        "authorId": "auth-teach-1",
+        "authorName": "Ms. Cooper",
+        "authorRole": "teacher",
+        "text": "ну нет",
+        "timestamp": "2026-06-15T19:41:59.818Z"
+      },
+      {
+        "id": "comment-17815525231134r0",
+        "authorId": "auth-teach-1",
+        "authorName": "Ms. Cooper",
+        "authorRole": "teacher",
+        "text": "почему",
+        "timestamp": "2026-06-15T19:42:03.113Z"
+      },
+      {
+        "id": "comment-1781552531069xnh",
+        "authorId": "auth-stud-1",
+        "authorName": "Sophia",
+        "authorRole": "student",
+        "text": "агаааааааааааа",
+        "timestamp": "2026-06-15T19:42:11.069Z"
+      },
+      {
+        "id": "comment-17815527445745f6",
+        "authorId": "auth-teach-1",
+        "authorName": "Ms. Cooper",
+        "authorRole": "teacher",
+        "text": "12345",
+        "timestamp": "2026-06-15T19:45:44.574Z"
+      },
+      {
+        "id": "comment-1781552751196pur",
+        "authorId": "auth-teach-1",
+        "authorName": "Ms. Cooper",
+        "authorRole": "teacher",
+        "text": "123456",
+        "timestamp": "2026-06-15T19:45:51.196Z"
       }
     ],
     "status": "draft",
@@ -293,6 +628,75 @@
     ],
     "students": [
       "auth-stud-1"
+    ],
+    "reminders": [
+      15
+    ]
+  },
+  {
+    "id": "lesson-17817886895069ki",
+    "title": "Show the Program for CCP",
+    "subject": "Science",
+    "gradeLevel": "Liam",
+    "duration": 30,
+    "date": "2026-06-17",
+    "startTime": "18:00",
+    "endTime": "18:30",
+    "objectives": "Show the Program, ask few questions",
+    "outline": "#### Test subject\n### Test markdown\n## Also test markdown\n- Test\n* Test",
+    "materials": [
+      "Методичні рекомендації до ККП",
+      "www.google.com"
+    ],
+    "checklist": [],
+    "comments": [
+      {
+        "id": "comment-1781789114444sr3",
+        "authorId": "auth-stud-2",
+        "authorName": "Liam",
+        "authorRole": "student",
+        "text": "hello",
+        "timestamp": "2026-06-18T13:25:14.444Z"
+      },
+      {
+        "id": "comment-1781789117856uqn",
+        "authorId": "user-1781788580491441",
+        "authorName": "Maksym",
+        "authorRole": "teacher",
+        "text": "What?",
+        "timestamp": "2026-06-18T13:25:17.856Z"
+      },
+      {
+        "id": "comment-178178912676955d",
+        "authorId": "auth-stud-2",
+        "authorName": "Liam",
+        "authorRole": "student",
+        "text": "Hey, i have some questions",
+        "timestamp": "2026-06-18T13:25:26.769Z"
+      },
+      {
+        "id": "comment-1781789186625iz7",
+        "authorId": "user-1781788580491441",
+        "authorName": "Maksym",
+        "authorRole": "teacher",
+        "text": "Не буду",
+        "timestamp": "2026-06-18T13:26:26.625Z"
+      },
+      {
+        "id": "comment-1781789191129ybu",
+        "authorId": "auth-stud-2",
+        "authorName": "Liam",
+        "authorRole": "student",
+        "text": "(((",
+        "timestamp": "2026-06-18T13:26:31.129Z"
+      }
+    ],
+    "status": "scheduled",
+    "teachers": [
+      "Staff"
+    ],
+    "students": [
+      "auth-stud-2"
     ],
     "reminders": [
       15

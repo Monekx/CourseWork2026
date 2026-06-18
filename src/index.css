@@ -1,5 +1,7 @@
 @import "tailwindcss";
 
+@variant dark (&:where(.dark, .dark *));
+
 /* Micro-animations and utility scrollbars */
 @layer utilities {
   .scrollbar-thin::-webkit-scrollbar {

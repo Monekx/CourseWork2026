@@ -479,9 +479,6 @@ export default function App() {
             <div>
               <h1 className="text-base font-extrabold text-slate-900 dark:text-slate-100 tracking-tight leading-tight flex items-center gap-2">
                 Co-Learn Lesson Planner
-                <span className="text-[10px] bg-indigo-100 dark:bg-indigo-950 text-indigo-800 dark:text-indigo-400 px-2 py-0.5 rounded font-mono font-semibold">
-                  v1.2.4 Live
-                </span>
               </h1>
               <p className="text-xs text-slate-505 dark:text-slate-400 hidden sm:inline">Collaborative syllabus and scheduling hub</p>
             </div>
@@ -532,12 +529,6 @@ export default function App() {
               </button>
             )}
 
-            <button
-              onClick={() => setShowAboutInfo(!showAboutInfo)}
-              className="p-2 text-slate-450 hover:text-slate-600 dark:text-slate-500 dark:hover:text-slate-300 transition-colors cursor-pointer"
-            >
-              <Info className="w-5 h-5" />
-            </button>
           </div>
         </div>
       </header>
@@ -568,24 +559,6 @@ export default function App() {
         </div>
       )}
 
-      {showAboutInfo && (
-        <div className="bg-white dark:bg-slate-900 border-b border-indigo-100 dark:border-slate-800 px-4 py-2 text-xs text-indigo-900 dark:text-indigo-300 select-none">
-          <div className="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-3 font-medium">
-            <div className="flex items-center gap-2">
-              <BookOpen className="w-4 h-4 text-indigo-500 shrink-0" />
-              <span>
-                <strong>Real-Time Sync Protocol:</strong> Running a Node.js server. Open multiple browser tabs (split-screen) or share the URL with classmates to see checklist ticks, outlines, and chats update on screen instantly.
-              </span>
-            </div>
-            <button
-              onClick={() => setShowAboutInfo(false)}
-              className="text-slate-405 hover:text-slate-600 dark:text-slate-500 dark:hover:text-slate-300 font-bold text-sm cursor-pointer px-2"
-            >
-              ×
-            </button>
-          </div>
-        </div>
-      )}
 
       <main className="flex-1 w-full max-w-7xl mx-auto px-4 lg:px-6 py-6 flex flex-col md:flex-row gap-6">
         <section className="flex-1 flex flex-col gap-4 min-w-0">
@@ -665,14 +638,13 @@ export default function App() {
         <div className="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4">
           <div className="flex items-center gap-2">
             <CalendarIcon className="w-3.5 h-3.5" />
-            <span>CollabAcademy Schedule System • Durability Mode Active</span>
+            <span>CollabAcademy Schedule System</span>
           </div>
           <div className="flex items-center gap-4 flex-wrap">
             <div className="flex items-center gap-1.5 text-slate-500">
               <span className={`w-2 h-2 rounded-full ${sseStatus === "connected" ? "bg-emerald-500" : "bg-rose-500"}`} />
               <span className="capitalize">{sseStatus} SSE Channel</span>
             </div>
-            <span>Built under AI Studio Build • Protected PII Isolation</span>
           </div>
         </div>
       </footer>

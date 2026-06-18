@@ -114,7 +114,8 @@ export default function LessonDetailPanel({
     }
   };
 
-  // Sync state if lesson changes externally
+  // ИСПРАВЛЕНИЕ: Синхронизируем стейт только тогда, когда физически изменился ID урока,
+  // либо если данные пришли снаружи, но пользователь НЕ находится в режиме активного редактирования метаданных.
   useEffect(() => {
     if (!isEditingMetadata) {
       setEditTitle(lesson.title);
@@ -125,11 +126,15 @@ export default function LessonDetailPanel({
       setEditStatus(lesson.status);
       setEditStudentId(lesson.students?.[0] || "");
     }
+  }, [lesson.id, lesson.title, lesson.subject, lesson.gradeLevel, lesson.duration, lesson.startTime, lesson.status, lesson.students, isEditingMetadata]);
+
+  // ИСПРАВЛЕНИЕ: Изолированная синхронизация контента (Objectives & Outline) — только если не открыто окно их редактирования.
+  useEffect(() => {
     if (!isEditingPlanTexts) {
       setEditObjectives(lesson.objectives);
       setEditOutline(lesson.outline);
     }
-  }, [lesson, isEditingMetadata, isEditingPlanTexts]);
+  }, [lesson.id, lesson.objectives, lesson.outline, isEditingPlanTexts]);
 
   // Scroll to bottom of chat
   useEffect(() => {
@@ -139,7 +144,6 @@ export default function LessonDetailPanel({
   }, [lesson.comments, activeTab]);
 
   const handleSaveMetadata = async () => {
-    // Calculate new end time based on start time + duration
     let endTime = lesson.endTime;
     try {
       const [h, m] = editStartTime.split(":").map(Number);
@@ -422,7 +426,7 @@ export default function LessonDetailPanel({
           <Users className="w-3.5 h-3.5 text-indigo-500 dark:text-indigo-400" />
           <span className="font-semibold text-slate-605 dark:text-slate-300">Active Coworkers here:</span>
           {lessonPresences.length === 0 ? (
-            <span className="text-slate-400 dark:text-slate-500 italic text-[10px]">Just you viewing this plan now (Open another tab as a student to test!)</span>
+            <span className="text-slate-400 dark:text-slate-500 italic text-[10px]">Just you viewing this plan now</span>
           ) : (
             <div className="flex items-center gap-1.5 flex-wrap">
               {lessonPresences.map(p => (
@@ -754,11 +758,11 @@ export default function LessonDetailPanel({
                       className={`flex flex-col max-w-[85%] rounded-2xl p-2.5 text-xs shadow-xs transition-opacity relative ${
                         isOwn 
                           ? "bg-indigo-600 text-white self-end rounded-br-none" 
-                          : "bg-white dark:bg-slate-850 text-slate-800 dark:text-slate-200 border border-slate-100 dark:border-slate-800/80 self-start rounded-bl-none"
+                          : "bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-200 border border-slate-100 dark:border-slate-700 self-start rounded-bl-none"
                       }`}
                     >
                       <div className="flex items-center gap-1.5 mb-1 text-[9px] font-sans">
-                        <span className={`font-bold uppercase ${isOwn ? "text-indigo-100" : "text-slate-550 dark:text-slate-400"}`}>
+                        <span className={`font-bold uppercase ${isOwn ? "text-indigo-100" : "text-slate-600 dark:text-slate-300"}`}>
                           {comment.authorName}
                         </span>
                         <span className={`px-1 rounded font-bold capitalize ${
@@ -768,11 +772,13 @@ export default function LessonDetailPanel({
                         }`}>
                           {comment.authorRole}
                         </span>
-                        <span className={`opacity-70 font-mono ml-auto ${isOwn ? "text-indigo-200" : "text-slate-400 dark:text-slate-500"}`}>
+                        <span className={`opacity-70 font-mono ml-auto ${isOwn ? "text-indigo-200" : "text-slate-400 dark:text-slate-400"}`}>
                           {new Date(comment.timestamp).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })}
                         </span>
                       </div>
-                      <p className="leading-relaxed whitespace-pre-wrap">{comment.text}</p>
+                      <p className={`leading-relaxed whitespace-pre-wrap font-sans ${isOwn ? "text-white" : "text-slate-800 dark:text-slate-100"}`}>
+                        {comment.text}
+                      </p>
                     </div>
                   );
                 })
